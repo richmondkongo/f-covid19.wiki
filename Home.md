@@ -1,0 +1,2 @@
+F-covid est un projet développé pendant la période de la covid-19. Elle a pour but de permettre à la population d'effectuer des tests de covid à partie d'un questionnaire; Tous ceux qui ont de fortes probabilités d'être atteint ont leur profil  qui est envoyé à un médecin pour de meilleures analyses.
+Elle offre un dashboard aux gouvernement afin de suivre l'évolution de la pandémie. 
